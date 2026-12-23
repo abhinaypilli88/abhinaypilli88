@@ -51,6 +51,7 @@ A Windows-based cybersecurity lab for real-time endpoint event collection, rule-
 **Tech Stack:** Python, Sysmon, Windows Event Logs, PowerShell, Streamlit, Plotly, Pytest, MITRE ATT&CK
 
 [View Repository](https://github.com/abhinaypilli88/SOC-Home-Lab)
+**Deployment:** Local Windows environment to protect sensitive endpoint security data.
 
 ### 🤖 AI Document Q&A Chatbot
 
@@ -65,7 +66,7 @@ An AI-powered document question-answering application designed to retrieve relev
 
 **Tech Stack:** Python, Generative AI, RAG, Streamlit
 
-[View Repository](https://github.com/abhinaypilli88/AI-Document-QA-Chatbot)
+[View Repository](https://github.com/abhinaypilli88/AI-Document-QA-Chatbot) | [Live Demo](https://abhinay-ai-document-chatbot.streamlit.app/)
 
 ### 🚀 Career Compass – Agentic AI Job Search Assistant
 
@@ -79,6 +80,7 @@ An AI-powered career assistant designed to simplify job discovery and support jo
 - Cloud-hosted application.
 
 **Tech Stack:** Python, Agentic AI, REST APIs, Cloud Deployment
+[View Repository](https://github.com/abhinaypilli88/agentic-job-search-assistant) | [Live Demo](https://abhinay-career-compass.streamlit.app/)
 
 ### 🌱 Krshak Saathee – Agricultural Analysis System
 
